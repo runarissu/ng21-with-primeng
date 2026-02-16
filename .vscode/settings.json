@@ -1,0 +1,21 @@
+{
+    "projectColors.mainColor": "#00ff00",
+    "window.title": "${rootName}${separator}${profileName}${separator}${appName}${separator}${activeEditorShort}${dirty}",
+    "workbench.colorCustomizations": {
+        "statusBarItem.warningBackground": "#00ff00",
+        "statusBarItem.warningForeground": "#000000",
+        "statusBarItem.warningHoverBackground": "#00ff00",
+        "statusBarItem.warningHoverForeground": "#00000090",
+        "statusBarItem.remoteBackground": "#00ff00",
+        "statusBarItem.remoteForeground": "#000000",
+        "statusBarItem.remoteHoverBackground": "#00ff00",
+        "statusBarItem.remoteHoverForeground": "#00000090"
+    },
+    "projectColors.name": "x:\\ng21-with-primeng",
+    "projectColors.isActivityBarColored": false,
+    "projectColors.isTitleBarColored": false,
+    "projectColors.isStatusBarColored": false,
+    "projectColors.isProjectNameColored": true,
+    "projectColors.isActiveItemsColored": false,
+    "projectColors.setWindowTitle": false
+}

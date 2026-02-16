@@ -1,1 +1,18 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'tailwindcss';
+@import 'primeicons/primeicons.css';
+
+.formly-radio-spacing .p-field-radiobutton {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.formly-radio-spacing .p-field-radiobutton:last-child {
+    margin-bottom: 0;
+}
+
+.p-field-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
